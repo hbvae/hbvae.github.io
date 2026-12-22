@@ -1,0 +1,143 @@
+---
+layout: null
+permalink: /
+redirect_from:
+  - /about/
+  - /about.html
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="赵浩博的个人主页" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>赵浩博 · Haobo Zhao</title>
+  <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+  <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700|newsreader:400,500,600,700,700i" rel="stylesheet" />
+  <link rel="icon" href="assets/avatar.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/styles.css?v=4" />
+  <script>try{const t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(_){}document.documentElement.dataset.js='1';</script>
+</head>
+<body>
+  <canvas id="ocean" aria-hidden="true"></canvas>
+  <div class="top-rule" aria-hidden="true"></div>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#hero" data-zh="赵浩博<i>.</i>" data-en="Haobo Zhao<i>.</i>">Haobo Zhao<i>.</i></a>
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="#about" data-zh="关于" data-en="About">关于</a>
+        <a href="#research" data-zh="研究" data-en="Research">研究</a>
+        <a href="#education" data-zh="教育" data-en="Education">教育</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch to English">EN</button>
+        <button class="theme-toggle" id="themeToggle" aria-label="切换深浅主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+        </button>
+        <button class="nav-burger" id="navBurger" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="intro-stage">
+        <div class="hero-banner">
+          <canvas id="heroCanvas" role="img" tabindex="0" aria-label="HELLO, HERE IS HAOBO ZHAO"></canvas>
+          <span class="orbit-label" aria-hidden="true">SYS.READY</span>
+          <button type="button" id="chime" aria-pressed="false"><i aria-hidden="true"></i><span data-zh="开启声音" data-en="Sound off">Sound off</span></button>
+          <div class="intro-copy" data-zh="中南大学 · 计算机科学与技术" data-en="Computer Science &amp; Technology · Central South University">中南大学 · 计算机科学与技术</div>
+          <a class="hero-banner-btn" href="#profile" aria-label="Profile">&gt; initiate_scroll()<i></i></a>
+        </div>
+      </div>
+      <div class="container hero-inner" id="profile">
+        <div class="profile-heading">
+          <p class="hero-eyebrow" data-zh="个人简介" data-en="Profile">个人简介</p>
+        <h1 class="hero-name">
+          <span class="type-slot"><span class="type-sizer" data-zh="你好，我是赵浩博" data-en="Hello, I'm Haobo Zhao">Hello, I'm Haobo Zhao</span><span class="type-out" aria-hidden="true"></span></span>
+          <span class="hero-name-zh"><span class="type-slot"><span class="type-sizer" data-zh="Haobo Zhao" data-en="赵浩博">赵浩博</span><span class="type-out" aria-hidden="true"></span></span></span>
+        </h1>
+        <p class="hero-title"><span class="type-slot"><span class="type-sizer" data-zh="中南大学 · 计算机学院 · 计算机科学与技术_" data-en="Computer Science &amp; Technology, Central South University_">Computer Science &amp; Technology, Central South University_</span><span class="type-out" aria-hidden="true"></span></span></p>
+        </div>
+        <button class="portrait" type="button" aria-pressed="false" aria-label="赵浩博的照片，切换完整照片与字符消散效果">
+          <img id="portraitPhoto" alt="Haobo Zhao" width="900" height="1260">
+          <canvas aria-hidden="true"></canvas>
+        </button>
+        <div class="profile-bio">
+        <p class="hero-desc hero-welcome no-margin-top" data-zh="欢迎访问我的个人主页！" data-en="Welcome to my personal homepage!">欢迎访问我的个人主页！</p>
+        <p class="hero-desc no-margin-top" data-zh="如果你也对智能体与 AI 安全感兴趣，欢迎来信交流。" data-en="If you’re interested in AI agents or AI safety, I’d love to hear from you.">如果你也对智能体与 AI 安全感兴趣，欢迎来信交流。</p>
+        <div class="hero-links">
+          <a class="hero-btn hero-btn-solid" title="zhaohaobo@csu.edu.cn" href="mailto:zhaohaobo@csu.edu.cn"><span data-zh="学校邮箱" data-en="CSU email">学校邮箱</span><span aria-hidden="true">↗</span></a>
+          <a class="hero-btn" title="zhaohaobo0302@163.com" href="mailto:zhaohaobo0302@163.com"><span data-zh="个人邮箱" data-en="Personal email">个人邮箱</span><span aria-hidden="true">↗</span></a>
+          <a class="hero-btn" href="https://github.com/hbvae" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container split">
+        <div class="reveal">
+          <div class="section-label"><span class="num">01</span><span class="name" data-zh="关于" data-en="About">关于</span></div>
+          <h2 class="section-title" data-zh="对未知保持<em>好奇</em>，<br>对生活满怀<em>热情</em>。" data-en="<em>Curious</em> about the unknown,<br><em>passionate</em> about life.">对未知保持<em>好奇</em>，<br>对生活满怀<em>热情</em>。</h2>
+        </div>
+        <div class="about-text reveal">
+          <p class="intro" data-zh="我在中南大学计算机学院学习计算机科学与技术。最近，我在研究<strong>医疗智能体</strong>和<strong>多模态智能体</strong>，也关注 AI 安全与智能体安全。" data-en="I study Computer Science and Technology at Central South University. My current research focuses on <strong>medical agents</strong> and <strong>multimodal agents</strong>. I’m also interested in AI safety and the safety of autonomous agents.">我在中南大学计算机学院学习计算机科学与技术。最近，我在研究<strong>医疗智能体</strong>和<strong>多模态智能体</strong>，也关注 AI 安全与智能体安全。</p>
+          <p class="life" data-zh="学习之余，我喜欢听现场音乐，耳机里常常循环播放着许嵩的歌。闲下来也爱逛街巷、品美食。" data-en="Outside of research, I love live music. I often have Vae on repeat. I also love exploring side streets and trying new food.">学习之余，我喜欢听现场音乐，耳机里常常循环播放着许嵩的歌。闲下来也爱逛街巷、品美食。</p>
+          <p class="thought" data-zh="在数据的洪流里，听见真实的回响。<br>在生活的节奏里，守住清醒的边界。" data-en="Amid the flood of data, I listen for echoes of real life. In the rhythm of each day, I try to keep a clear head.">在数据的洪流里，听见真实的回响。<br>在生活的节奏里，守住清醒的边界。</p>
+          <ul class="meta-list">
+            <li><span class="k" data-zh="所在地" data-en="Location">所在地</span><span class="v" data-zh="湖南长沙" data-en="Changsha, Hunan, China">湖南长沙</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="research">
+      <div class="container split">
+        <div class="reveal">
+          <div class="section-label"><span class="num">02</span><span class="name" data-zh="研究" data-en="Research">研究</span></div>
+          <h2 class="section-title" data-zh="我不断<em>回望</em>的问题" data-en="Questions I keep <em>returning to</em>">我不断<em>回望</em>的问题</h2>
+          <p class="section-lead" data-zh="我希望人工智能更好地理解真实世界，也希望它在辅助人们决策时值得信赖。" data-en="I want AI to understand the world we live in and earn our trust when it helps us make decisions.">我希望人工智能更好地理解真实世界，也希望它在辅助人们决策时值得信赖。</p>
+        </div>
+        <div class="research-figure reveal">
+          <div class="topic-map">
+            <svg aria-hidden="true" viewBox="0 0 400 200" preserveAspectRatio="none"><path d="M96 46H304V154H96Z"/><path d="M96 46L304 154M304 46L96 154"/></svg>
+            <button type="button" aria-pressed="true" aria-controls="question-0"><span data-zh="医疗智能体" data-en="Medical agents">医疗智能体</span></button>
+            <button type="button" aria-pressed="false" aria-controls="question-1"><span data-zh="多模态智能体" data-en="Multimodal agents">多模态智能体</span></button>
+            <button type="button" aria-pressed="false" aria-controls="question-2"><span data-zh="AI 安全" data-en="AI safety">AI 安全</span></button>
+            <button type="button" aria-pressed="false" aria-controls="question-3"><span data-zh="智能体安全" data-en="Agent safety">智能体安全</span></button>
+          </div>
+          <div class="topic-caption" aria-live="polite">
+            <p id="question-0" data-zh="医疗智能体怎样才能准确理解患者的描述？" data-en="How can medical agents make sense of what patients tell them?">医疗智能体怎样才能准确理解患者的描述？</p>
+            <p id="question-1" hidden data-zh="当图像和文字传递的信息不一致时，智能体该如何判断？" data-en="How should an agent respond when an image and a written account disagree?">当图像和文字传递的信息不一致时，智能体该如何判断？</p>
+            <p id="question-2" hidden data-zh="当证据不足时，AI 能否坦诚地说“我不确定”？" data-en="Can AI acknowledge uncertainty when the evidence is thin?">当证据不足时，AI 能否坦诚地说“我不确定”？</p>
+            <p id="question-3" hidden data-zh="哪些决定可以交给智能体，哪些必须由人来确认？" data-en="Which decisions can we delegate to agents, and which need human approval?">哪些决定可以交给智能体，哪些必须由人来确认？</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container split">
+        <div class="reveal">
+          <div class="section-label"><span class="num">03</span><span class="name" data-zh="教育" data-en="Education">教育</span></div>
+          <h2 class="section-title" data-zh="求学<em>经历</em>" data-en="My <em>education</em>">求学<em>经历</em></h2>
+        </div>
+        <div class="edu-block reveal">
+          <div class="edu-when" data-zh="2024 年 9 月至今" data-en="Sep 2024 – Present">2024 年 9 月至今</div>
+          <div class="edu-body"><h3 data-zh="中南大学" data-en="Central South University">中南大学</h3><p class="edu-degree" data-zh="计算机学院 · 计算机科学与技术专业" data-en="School of Computer Science and Engineering<br>Computer Science &amp;amp; Technology">计算机学院 · 计算机科学与技术专业</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><p class="footer-copy">© <span id="year"></span> <b data-zh="赵浩博" data-en="Haobo Zhao">赵浩博</b><span data-zh=" — 个人主页" data-en=" — Personal homepage"> — 个人学术主页</span></p><a class="footer-top" href="#hero" data-zh="回到顶部" data-en="Back to top">回到顶部</a></div></footer>
+  <script src="assets/main.js?v=4"></script>
+  <script src="assets/stardust.js?v=4"></script>
+  <script src="assets/ocean.js"></script>
+  <script src="assets/portrait-data.js"></script>
+  <script src="assets/portrait.js"></script>
+</body>
+</html>
